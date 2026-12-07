@@ -1,1 +1,10 @@
-git add .
+# Ignore all node_modules
+**/node_modules/
+
+# Ignore all environment files
+**/.env
+**/.env.*
+
+# Ignore build folders
+**/dist/
+**/build/
