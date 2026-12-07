@@ -10,7 +10,8 @@ import cors from 'cors';
 dotenv.config();
 const app = Express();
 app.use(cors({
-    origin: 'http://localhost:5173',
+    // origin: 'http://localhost:5173',
+    origin: "https://interview-ai-zeta-three.vercel.app",
     credentials: true,
 }))
 
