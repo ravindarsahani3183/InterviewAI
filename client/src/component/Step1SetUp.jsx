@@ -123,10 +123,10 @@ const Step1SetUp = ({ onStart }) => {
             Interview Setup
           </h2>
           <div className="space-y-6">
-            <div className="relative">
-              <FaUserTie className="absolute top-4 left-4 text-gray-400" />
+            <div className="relative flex items-center">
+              <FaUserTie className="absolute top-5 left-4 text-gray-400" />
               <input type="text" placeholder="Enter Role"
-                className="w-full pl-12 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
+                className="w-full pl-12 py-3 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
                 onChange={(e) => setRole(e.target.value)} value={role}
               />
 
@@ -134,9 +134,9 @@ const Step1SetUp = ({ onStart }) => {
           </div>
           <div className="space-y-6">
             <div className="relative flex items-center">
-              <FaBriefcase className="absolute top-4 left-4 text-gray-400" />
+              <FaBriefcase className="absolute top-5 left-4 text-gray-400" />
               <input type="text" placeholder="Exprience (e.g. 2 years)"
-                className="w-full py-5 pl-12 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
+                className="w-full py-3 pl-12 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
                 onChange={(e) => setExperience(e.target.value)} value={experience}
               />
 
