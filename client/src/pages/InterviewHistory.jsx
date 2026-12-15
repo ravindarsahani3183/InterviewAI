@@ -20,7 +20,7 @@ const InterviewHistory = () => {
     getMyInterviews()
   },[])
   return (
-    <div className="min-h-screen bg-linear-to-br from-gray-50 py-10">
+    <div className="min-h-screen bg-linear-to-br from-gray-50 py-10 w-[90vw] lg:w-[70vw] max-w-[90%]">
         <div className='w-[90vw] lg:w-[70vw] max-w-[90%] mx-auto'>
             <div className='mb-10 w-full flex items-start gap-4 flex-wrap'>
                 <button 
