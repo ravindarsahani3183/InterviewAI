@@ -133,10 +133,10 @@ const Step1SetUp = ({ onStart }) => {
             </div>
           </div>
           <div className="space-y-6">
-            <div className="relative">
+            <div className="relative flex items-center">
               <FaBriefcase className="absolute top-4 left-4 text-gray-400" />
               <input type="text" placeholder="Exprience (e.g. 2 years)"
-                className="w-full pl-12 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
+                className="w-full py-5 pl-12 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
                 onChange={(e) => setExperience(e.target.value)} value={experience}
               />
 
