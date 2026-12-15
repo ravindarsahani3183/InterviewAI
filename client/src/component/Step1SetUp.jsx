@@ -122,7 +122,7 @@ const Step1SetUp = ({ onStart }) => {
           <h2 className="text-3xl font-bold text-gray-800 mb-8">
             Interview Setup
           </h2>
-          <div className="space-y-6">
+          <div className="space-y-6 py-5">
             <div className="relative flex items-center">
               <FaUserTie className="absolute top-4 left-4 text-gray-400" />
               <input type="text" placeholder="Enter Role"
@@ -132,7 +132,7 @@ const Step1SetUp = ({ onStart }) => {
 
             </div>
           </div>
-          <div className="space-y-6 mt-5">
+          <div className="space-y-6">
             <div className="relative flex items-center">
               <FaBriefcase className="absolute top-4 left-4 text-gray-400" />
               <input type="text" placeholder="Exprience (e.g. 2 years)"
