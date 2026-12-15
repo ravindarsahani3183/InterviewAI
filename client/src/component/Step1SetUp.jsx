@@ -124,19 +124,19 @@ const Step1SetUp = ({ onStart }) => {
           </h2>
           <div className="space-y-6">
             <div className="relative flex items-center">
-              <FaUserTie className="absolute top-5 left-4 text-gray-400" />
+              <FaUserTie className="absolute top-4 left-4 text-gray-400" />
               <input type="text" placeholder="Enter Role"
-                className="w-full pl-12 py-3 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
+                className="w-full pl-10 py-3 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
                 onChange={(e) => setRole(e.target.value)} value={role}
               />
 
             </div>
           </div>
-          <div className="space-y-6">
+          <div className="space-y-6 mt-5">
             <div className="relative flex items-center">
-              <FaBriefcase className="absolute top-5 left-4 text-gray-400" />
+              <FaBriefcase className="absolute top-4 left-4 text-gray-400" />
               <input type="text" placeholder="Exprience (e.g. 2 years)"
-                className="w-full py-3 pl-12 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
+                className="w-full py-3 pl-10 pr-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-500 outline-none transition"
                 onChange={(e) => setExperience(e.target.value)} value={experience}
               />
 
