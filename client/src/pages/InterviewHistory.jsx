@@ -21,7 +21,7 @@ const InterviewHistory = () => {
   },[])
   return (
     <div className="min-h-screen bg-linear-to-br from-gray-50 py-10">
-        <div className='w-[90vw] lg:w-[70vw] max-w-[90%] mx-auto'>
+        <div className='w-[90vw] lg:w-[85vw] max-w-[95%] mx-auto'>
             <div className='mb-10 w-full flex items-start gap-4 flex-wrap'>
                 <button 
                 onClick={()=>navigate("/")}
@@ -43,7 +43,7 @@ const InterviewHistory = () => {
             </p>
         </div> 
         : 
-        <div className='grid gap-3 w-[90vw] lg:w-[70vw] max-w-[90%] mx-auto'>
+        <div className='grid gap-3 w-[90vw] lg:w-[85vw] max-w-[95%] mx-auto'>
             {interviews.map((item, index) =>(
                 <div key={index} 
                 onClick={() =>navigate(`/report/${item._id}`)}
